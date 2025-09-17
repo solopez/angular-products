@@ -7,5 +7,4 @@ import { Component } from '@angular/core';
   styleUrl: './product-card.css'
 })
 export class ProductCard {
-
 }
